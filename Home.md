@@ -1,1 +1,1 @@
-Welcome to the Solo-Capstone wiki!
+Welcome to the Postagram wiki!
