@@ -51,6 +51,9 @@
 * As a logged-in user, I want to be able to view recent comments from posts of users I follow and my own. 
 * I should be able to click on a post to view the comments for that specific post. 
 
+### Update Comments 
+* As a logged-in user, I should be able to go to comment I made previously and edit its contents to a new comment.
+
 ### Delete Comments 
 * As a logged-in user, I want to be able to delete a comment that I created for a post.
 * On a post where I left a comment, there should be a button that allows me to delete the comment from the post.
